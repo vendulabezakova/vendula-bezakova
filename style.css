@@ -552,6 +552,12 @@ h3 { font-size: 1.15rem; }
   box-shadow: var(--shadow);
 }
 
+.form-disclaimer {
+  font-size: 0.85rem;
+  color: var(--c-muted);
+  margin-top: 12px;
+}
+
 .field { margin-bottom: 18px; }
 .field label {
   display: block;
