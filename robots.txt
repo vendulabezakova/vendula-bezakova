@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vendulabezakova.github.io/vendula-bezakova/sitemap.xml
+Sitemap: https://vendulabezakova.cz/sitemap.xml

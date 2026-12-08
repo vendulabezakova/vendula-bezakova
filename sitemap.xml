@@ -1,6 +1,16 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://vendulabezakova.cz/</loc>
 <lastmod>2026-12-08</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://vendulabezakova.cz/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://vendulabezakova.cz/en/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://vendulabezakova.cz/"/>
+</url>
+<url>
+<loc>https://vendulabezakova.cz/en/</loc>
+<lastmod>2026-12-08</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://vendulabezakova.cz/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://vendulabezakova.cz/en/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://vendulabezakova.cz/"/>
 </url>
 </urlset>

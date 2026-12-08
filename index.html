@@ -1,21 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vendula Bezáková – Web Specialist</title>
-  <meta name="description" content="Vendula Bezáková – web specialist. I take care of websites, content, SEO and UX.">
+  <title>Vendula Bezáková – web specialistka</title>
+  <meta name="description" content="Vendula Bezáková – web specialistka. Starám se o weby, jejich obsah, SEO a UX.">
   <link rel="canonical" href="https://vendulabezakova.cz/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="cs" href="https://vendulabezakova.cz/">
+  <link rel="alternate" hreflang="en" href="https://vendulabezakova.cz/en/">
+  <link rel="alternate" hreflang="x-default" href="https://vendulabezakova.cz/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="website">
-  <<meta property="og:url" content="https://vendulabezakova.cz/">
-  <meta property="og:title" content="Vendula Bezáková – Web Specialist">
-  <meta property="og:description" content="I take care of websites, content, SEO and UX.">
+  <meta property="og:url" content="https://vendulabezakova.cz/">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Vendula Bezáková – web specialistka">
+  <meta property="og:description" content="Starám se o weby, jejich obsah, SEO a UX.">
   <meta property="og:image" content="https://vendulabezakova.cz/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Vendula Bezáková – Web Specialist">
+  <meta property="og:image:alt" content="Vendula Bezáková – web specialistka">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -23,7 +28,7 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Vendula Bezáková",
-      "jobTitle": "Web Specialist",
+      "jobTitle": "Web specialistka",
       "url": "https://vendulabezakova.cz/",
       "image": "https://vendulabezakova.cz/images/vendula-bezakova-profile-photo.webp",
       "sameAs": [
@@ -36,8 +41,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat+Alternates:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="script.js?v=4" defer></script>
+  <link rel="stylesheet" href="/style.css?v=6">
+  <script src="/script.js?v=5" defer></script>
   <script data-goatcounter="https://vendulabezakova.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -53,32 +58,46 @@
     <symbol id="i-prev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
     <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12 M18 6L6 18"/></symbol>
+    <symbol id="i-flag-cz" viewBox="-0.43 0 6 4" preserveAspectRatio="xMidYMid slice"><path fill="#fff" d="M0 0h6v2H0z"/><path fill="#d7141a" d="M0 2h6v2H0z"/><path fill="#11457e" d="M0 0l3 2-3 2z"/></symbol>
+    <clipPath id="flag-gb-clip"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
+    <symbol id="i-flag-gb" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l60 30m0-30L0 30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-gb-clip)" d="M0 0l60 30m0-30L0 30"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#c8102e" stroke-width="6" d="M30 0v30M0 15h60"/></symbol>
   </svg>
 
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="#about">Vendula Bezáková</a>
 
       <!-- Hamburger works without JS thanks to the checkbox; JS only enhances it -->
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Otevřít menu">
       <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
         <svg class="icon icon-open"><use href="#i-menu"/></svg>
         <svg class="icon icon-close"><use href="#i-close"/></svg>
       </label>
 
-      <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" aria-label="Hlavní menu">
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#certificates">Certificates</a></li>
-          <li><a href="#community">Community</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
+          <li><a href="#about">O mně</a></li>
+          <li><a href="#projects">Projekty</a></li>
+          <li><a href="#experience">Zkušenosti</a></li>
+          <li><a href="#skills">Dovednosti</a></li>
+          <li><a href="#certificates">Certifikáty</a></li>
+          <li><a href="#community">Komunita</a></li>
+          <li><a href="#contact" class="nav-cta">Kontakt</a></li>
         </ul>
       </nav>
+
+      <!-- Language switcher: <details> works without JS; JS closes it on Esc / outside click and keeps the #section -->
+      <details class="lang-switch">
+        <summary class="lang-toggle" aria-label="Jazyk: čeština. Změnit jazyk">
+          <svg class="flag" aria-hidden="true"><use href="#i-flag-cz"/></svg>
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="/" hreflang="cs" lang="cs" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#i-flag-cz"/></svg> CS</a></li>
+          <li><a href="/en/" hreflang="en" lang="en"><svg class="flag" aria-hidden="true"><use href="#i-flag-gb"/></svg> EN</a></li>
+        </ul>
+      </details>
     </div>
   </header>
 
@@ -88,16 +107,16 @@
     <section class="hero" id="about">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Hi, I'm</p>
-          <h1>Vendula Bezáková <span class="dash">–</span> <span class="role">Web Specialist</span></h1>
-          <p class="lead">I take care of websites from content to code. I keep them fast, findable and easy to use, with SEO, analytics and UX in mind. I love learning new things and turning them into practical improvements – my top CliftonStrengths are Learner, Futuristic and Relator.</p>
+          <p class="eyebrow">Ahoj, jsem</p>
+          <h1>Vendula Bezáková <span class="dash">–</span> <span class="role">web specialistka</span></h1>
+          <p class="lead">Starám se o weby od obsahu až po kód. Dbám na to, aby byly rychlé, dohledatelné a snadno použitelné – s ohledem na SEO, analytiku a UX. Ráda se učím nové věci a proměňuju je v praktická zlepšení. Mezi mé hlavní talenty podle CliftonStrengths patří Learner, Futuristic a Relator.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Get in touch</a>
-            <a class="btn btn-ghost" href="#experience">See my experience</a>
+            <a class="btn btn-primary" href="#contact">Napište mi</a>
+            <a class="btn btn-ghost" href="#experience">Moje zkušenosti</a>
           </div>
         </div>
         <div class="hero-photo">
-          <img src="images/vendula-bezakova-profile-photo.webp" alt="Portrait of Vendula Bezáková" width="420" height="420">
+          <img src="/images/vendula-bezakova-profile-photo.webp" alt="Portrét Venduly Bezákové" width="420" height="420">
         </div>
       </div>
     </section>
@@ -105,127 +124,127 @@
     <!-- Projects -->
     <section class="section section-alt" id="projects">
       <div class="container">
-        <h2>Projects</h2>
+        <h2>Projekty</h2>
         <div class="cards projects">
           <!-- To add a project, copy an <article> and change its contents -->
           <article class="card project-card">
-            <img class="card-img" src="images/projects/mapa-slasti.webp" alt="Sexy Silver exhibition website: pink rotary phone on cyanotype bedding next to the exhibition title" loading="lazy" width="1280" height="800">
+            <img class="card-img" src="/images/projects/mapa-slasti.webp" alt="Web výstavy Sexy Silver: růžový telefon s číselníkem na povlečení v technice kyanotypie vedle názvu výstavy" loading="lazy" width="1280" height="800">
             <div class="card-body">
-              <h3>Sexy Silver – exhibition website</h3>
-              <p>A one-page website for Miloslava Dočkalová's art-research exhibition in Prague. Visitors scan a QR code in the installation and listen to the research recordings right on their phones.</p>
-              <ul class="tags tags-small"><li>HTML/CSS/JS</li><li>Google Apps Script</li><li>Performance</li><li>GDPR</li><li>Bilingual</li></ul>
+              <h3>Sexy Silver – web výstavy</h3>
+              <p>Jednostránkový web k umělecko-výzkumné výstavě Miloslavy Dočkalové v Praze. Návštěvníci naskenují QR kód v instalaci a výzkumné nahrávky si poslechnou přímo v telefonu.</p>
+              <ul class="tags tags-small"><li>HTML/CSS/JS</li><li>Google Apps Script</li><li>Performance</li><li>GDPR</li><li>Dvojjazyčný web</li></ul>
               <div class="card-links">
                 <a href="https://mapaslasti.cz" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Live site
+                  <svg class="icon"><use href="#i-external"/></svg> Web
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/tikdobezikolem.jpg" alt="Ti, kdo běží kolem blog homepage" loading="lazy">
+            <img class="card-img" src="/images/projects/tikdobezikolem.jpg" alt="Úvodní stránka blogu Ti, kdo běží kolem" loading="lazy">
             <div class="card-body">
               <h3>Ti, kdo běží kolem</h3>
-              <p>My own WordPress blog about solo travel in the mountains. I redesigned it, rewrote and structured the content, and take care of its SEO.</p>
-              <ul class="tags tags-small"><li>WordPress</li><li>Content</li><li>SEO</li><li>UX</li></ul>
+              <p>Můj vlastní blog na WordPressu o sólo cestování po horách. Udělala jsem mu redesign, přepsala a přestrukturovala obsah a starám se o jeho SEO.</p>
+              <ul class="tags tags-small"><li>WordPress</li><li>Obsah</li><li>SEO</li><li>UX</li></ul>
               <div class="card-links">
                 <a href="https://tikdobezikolem.cz/" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Live site
+                  <svg class="icon"><use href="#i-external"/></svg> Web
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/oudeep.png" alt="Oudeep homepage" loading="lazy">
+            <img class="card-img" src="/images/projects/oudeep.png" alt="Úvodní stránka webu Oudeep" loading="lazy">
             <div class="card-body">
               <h3>Oudeep</h3>
-              <p>Website for a Gallup strengths coach. I did the redesign, built custom content with ACF and set up the language versions.</p>
-              <ul class="tags tags-small"><li>WordPress</li><li>ACF</li><li>Multilingual</li></ul>
+              <p>Web pro koučku silných stránek podle Gallupa. Udělala jsem redesign, vlastní obsahové bloky v ACF a nastavila jazykové mutace.</p>
+              <ul class="tags tags-small"><li>WordPress</li><li>ACF</li><li>Vícejazyčný web</li></ul>
               <div class="card-links">
                 <a href="https://www.oudeep.com/" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Live site
+                  <svg class="icon"><use href="#i-external"/></svg> Web
                 </a>
                 <a href="https://github.com/vendulabezakova/oudeep" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/fintokei-program-finder.png" alt="Fintokei Program Finder quiz, first question" loading="lazy">
+            <img class="card-img" src="/images/projects/fintokei-program-finder.png" alt="Kvíz Fintokei Program Finder, první otázka" loading="lazy">
             <div class="card-body">
               <h3>Fintokei Program Finder</h3>
-              <p>A short quiz for the Fintokei website that helps new traders choose the right prop trading challenge. It was embedded on the site via a Bloomreach weblayer.</p>
+              <p>Krátký kvíz pro web Fintokei, který novým traderům pomáhá vybrat vhodnou prop tradingovou výzvu. Na web byl vložen pomocí Bloomreach weblayeru.</p>
               <ul class="tags tags-small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bloomreach</li></ul>
               <div class="card-links">
                 <a href="https://vendulabezakova.github.io/fintokei-program-finder/demo.html" target="_blank" rel="noopener">
                   <svg class="icon"><use href="#i-external"/></svg> Demo
                 </a>
                 <a href="https://github.com/vendulabezakova/fintokei-program-finder" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/bivouachunter.png" alt="BivouacHunter map with filters for bivouac spots" loading="lazy">
+            <img class="card-img" src="/images/projects/bivouachunter.png" alt="Mapa BivouacHunter s filtry míst na bivak" loading="lazy">
             <div class="card-body">
               <h3>BivouacHunter</h3>
-              <p>An app for finding safe bivouac spots, with filters for water sources, shelter, terrain and more. Built as a project for the Czechitas UX course.</p>
+              <p>Aplikace pro hledání bezpečných míst na bivak s filtry podle zdrojů vody, úkrytu, terénu a dalších. Vznikla jako projekt v UX kurzu Czechitas.</p>
               <ul class="tags tags-small"><li>Django</li><li>Leaflet</li><li>UX</li></ul>
               <div class="card-links">
                 <a href="https://vendulabezakova.github.io/BivouacHunter-CaseStudy/" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Case study
+                  <svg class="icon"><use href="#i-external"/></svg> Případová studie
                 </a>
                 <a href="https://github.com/vendulabezakova/bivouachunter" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/bivouac-hunter-prezentace.png" alt="BivouacHunter map with filters for bivouac spots" loading="lazy">
+            <img class="card-img" src="/images/projects/bivouac-hunter-prezentace.png" alt="Úvodní slide UX prezentace BivouacHunter" loading="lazy">
             <div class="card-body">
-              <h3>BivouacHunter - UX presentation</h3>
-              <p>A 13-slide walkthrough of the UX process behind BivouacHunter: problem, survey and interviews, competitor analysis, persona, wireframes and usability testing. Responsive, with keyboard and swipe navigation.</p>
-              <ul class="tags tags-small"><li>UX Research</li><li>Usability testing</li><li>Wireframes</li><li>HTML/CSS/JS</li></ul>
+              <h3>BivouacHunter – UX prezentace</h3>
+              <p>Prezentace o 13 slidech, která provází UX procesem aplikace BivouacHunter: problém, dotazník a rozhovory, analýza konkurence, persona, wireframy a testování použitelnosti. Responzivní, s ovládáním klávesnicí i swipem.</p>
+              <ul class="tags tags-small"><li>UX Research</li><li>Testování použitelnosti</li><li>Wireframy</li><li>HTML/CSS/JS</li></ul>
               <div class="card-links">
                 <a href="https://vendulabezakova.github.io/BivouacHunter-prezentace/" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Live site
+                  <svg class="icon"><use href="#i-external"/></svg> Web
                 </a>
                 <a href="https://github.com/vendulabezakova/BivouacHunter-prezentace" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/minka-dockalova.png" alt="BivouacHunter map with filters for bivouac spots" loading="lazy">
+            <img class="card-img" src="/images/projects/minka-dockalova.png" alt="Úvodní stránka portfolia Minky Dočkalové" loading="lazy">
             <div class="card-body">
-              <h3>Portfolio site for an artist and psychologist</h3>
-              <p>A personal portfolio and booking site for Minka Dočkalová, a psychologist, visual artist and researcher. It presents her projects and offers workshops, lectures and consultations. Exhibitions and press mentions are managed by the artist herself in a Google Sheet and loaded dynamically, and the site includes a contact form and a Czech/English switch.</p>
-              <ul class="tags tags-small"><li>HTML/CSS/JS</li><li>Google Apps Script</li><li>Bilingual</li></ul>
+              <h3>Portfolio pro umělkyni a psycholožku</h3>
+              <p>Osobní portfolio a rezervační web pro Minku Dočkalovou – psycholožku, výtvarnici a výzkumnici. Představuje její projekty a nabízí workshopy, přednášky a konzultace. Výstavy a zmínky v médiích si umělkyně spravuje sama v Google Sheets a web je načítá dynamicky. Součástí je kontaktní formulář a přepínání češtiny a angličtiny.</p>
+              <ul class="tags tags-small"><li>HTML/CSS/JS</li><li>Google Apps Script</li><li>Dvojjazyčný web</li></ul>
               <div class="card-links">
                 <a href="https://vendulabezakova.github.io/minka-dockalova/" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Preview
+                  <svg class="icon"><use href="#i-external"/></svg> Náhled
                 </a>
                 <a href="https://github.com/vendulabezakova/minka-dockalova" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
           </article>
           <article class="card project-card">
-            <img class="card-img" src="images/projects/naomak.png" alt="naomak.cz – redesign concept" loading="lazy">
+            <img class="card-img" src="/images/projects/naomak.png" alt="naomak.cz – koncept redesignu" loading="lazy">
             <div class="card-body">
-              <h3>naomak.cz – redesign concept</h3>
-              <p>A redesign proposal for naomak.cz, a Czech upholstery studio that renovates old furniture and sells one-of-a-kind pieces. The concept focuses on a clear shop, a before/after renovation story and a simple way to send a photo of your own piece for a quote. Designed for WordPress. Concept stage, not yet implemented.</p>
+              <h3>naomak.cz – koncept redesignu</h3>
+              <p>Návrh redesignu pro naomak.cz, české čalounictví, které renovuje starý nábytek a prodává originální kusy. Koncept stojí na přehledném e-shopu, ukázkách renovací před a po a jednoduchém způsobu, jak poslat fotku vlastního kusu na nacenění. Navrženo pro WordPress. Ve fázi konceptu, zatím neimplementováno.</p>
               <ul class="tags tags-small"><li>WordPress</li><li>UX</li><li>E-commerce</li><li>Prototype</li></ul>
               <div class="card-links">
                 <a href="https://vendulabezakova.github.io/naomak.cz/prototype" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-external"/></svg> Preview
+                  <svg class="icon"><use href="#i-external"/></svg> Náhled
                 </a>
                 <a href="https://github.com/vendulabezakova/naomak.cz" target="_blank" rel="noopener">
-                  <svg class="icon"><use href="#i-github"/></svg> Code on GitHub
+                  <svg class="icon"><use href="#i-github"/></svg> Kód na GitHubu
                 </a>
               </div>
             </div>
@@ -237,36 +256,36 @@
     <!-- Experience -->
     <section class="section" id="experience">
       <div class="container">
-        <h2>Experience</h2>
+        <h2>Zkušenosti</h2>
         <ol class="timeline">
           <li class="timeline-item is-current">
-            <p class="timeline-date"><time datetime="2025">2025</time> – now</p>
-            <h3>Side projects</h3>
-            <p class="timeline-company"><span class="muted">in my free time</span></p>
-            <p>Websites for friends, artists and small projects – from design and build to hosting, forms and SEO.</p>
+            <p class="timeline-date"><time datetime="2025">2025</time> – dosud</p>
+            <h3>Vedlejší projekty</h3>
+            <p class="timeline-company"><span class="muted">ve volném čase</span></p>
+            <p>Weby pro přátele, umělce a malé projekty – od návrhu a tvorby až po hosting, formuláře a SEO.</p>
           </li>
 
           <li class="timeline-item">
             <p class="timeline-date"><time datetime="2020-11">11/2020</time> – 11/2026</p>
             <h3>Web Specialist</h3>
             <p class="timeline-company">
-              <span class="brand">Purple Trading</span> <span class="muted">forex broker</span>
-              <span class="brand">Fintokei</span> <span class="muted">prop trading firm, since 2023</span>
+              <span class="brand">Purple Trading</span> <span class="muted">forexový broker</span>
+              <span class="brand">Fintokei</span> <span class="muted">prop tradingová firma, od roku 2023</span>
             </p>
-            <p>I looked after the content and technical health of two corporate websites in several languages. I wrote wireframes and specifications for new pages and widgets, tested them with developers and agencies before launch, and built campaign landing pages in the CMS. I worked on on-page SEO, GA4 reporting and Core Web Vitals, and used Claude Code with GitHub version control to speed up routine website changes</p>
+            <p>Starala jsem se o obsah a technický stav dvou firemních webů v několika jazycích. Připravovala jsem wireframy a zadání nových stránek a widgetů, před spuštěním je testovala s vývojáři a agenturami a v CMS stavěla landing pages pro kampaně. Věnovala jsem se on-page SEO, reportingu v GA4 a Core Web Vitals a rutinní úpravy webu jsem si zrychlovala pomocí Claude Code a verzování na GitHubu.</p>
           </li>
 
           <li class="timeline-item">
             <p class="timeline-date"><time datetime="2018-06">6/2018</time> – <time datetime="2020-03">3/2020</time></p>
             <h3>Online Marketing Specialist</h3>
             <p class="timeline-company"><span class="brand">CleverFarm</span> <span class="muted">startup</span></p>
-            <p>I ran online marketing for a company building farm management and IoT solutions: website content and SEO, PPC campaigns in Sklik and Google Ads, conversion tracking with Google Tag Manager and Analytics, email campaigns and social media.</p>
+            <p>Měla jsem na starosti online marketing firmy, která vyvíjí řešení pro řízení farem a IoT: obsah webu a SEO, PPC kampaně v Skliku a Google Ads, měření konverzí přes Google Tag Manager a Analytics, e-mailové kampaně a sociální sítě.</p>
           </li>
           <li class="timeline-item">
             <p class="timeline-date"><time datetime="2016-02">2/2016</time> – <time datetime="2018-05">5/2018</time></p>
             <h3>Online Marketing Specialist</h3>
-            <p class="timeline-company"><span class="brand">Slam.CZ</span> <span class="muted">web agency</span></p>
-            <p>I managed websites and online campaigns for agency clients, including SEO, PPC, email and social media, and reported results to them using Google Analytics.</p>
+            <p class="timeline-company"><span class="brand">Slam.CZ</span> <span class="muted">webová agentura</span></p>
+            <p>Spravovala jsem weby a online kampaně klientů agentury včetně SEO, PPC, e-mailingu a sociálních sítí a výsledky jsem jim reportovala z Google Analytics.</p>
           </li>
         </ol>
       </div>
@@ -275,22 +294,22 @@
     <!-- Skills -->
     <section class="section section-alt" id="skills">
       <div class="container">
-        <h2>Skills</h2>
+        <h2>Dovednosti</h2>
         <div class="skills-grid">
           <div class="skill-group">
             <h3>Frontend</h3>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>Sass</li><li>JavaScript</li><li>Bootstrap</li><li>Accessibility</li><li>Performance / Core Web Vitals</li></ul>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Sass</li><li>JavaScript</li><li>Bootstrap</li><li>Přístupnost</li><li>Výkon / Core Web Vitals</li></ul>
           </div>
           <div class="skill-group">
             <h3>CMS</h3>
             <ul class="tags"><li>WordPress</li><li>ACF</li><li>Polylang</li></ul>
           </div>
           <div class="skill-group">
-            <h3>Backend &amp; data</h3>
+            <h3>Backend a data</h3>
             <ul class="tags"><li>Python</li><li>Django</li><li>Supabase</li></ul>
           </div>
           <div class="skill-group">
-            <h3>SEO, analytics &amp; personalization</h3>
+            <h3>SEO, analytika a personalizace</h3>
             <ul class="tags"><li>SEO</li><li>Google Search Console</li><li>Google Analytics 4</li><li>Bloomreach</li></ul>
           </div>
           <div class="skill-group">
@@ -298,8 +317,8 @@
             <ul class="tags"><li>UX design</li><li>Figma</li><li>A/B testing</li></ul>
           </div>
           <div class="skill-group">
-            <h3>Tools</h3>
-            <ul class="tags"><li>VS Code</li><li>Git &amp; GitHub</li><li>Claude Code <small>(AI-assisted development)</small></li><li>FTP</li><li>GitHub Pages</li></ul>
+            <h3>Nástroje</h3>
+            <ul class="tags"><li>VS Code</li><li>Git &amp; GitHub</li><li>Claude Code <small>(vývoj s pomocí AI)</small></li><li>FTP</li><li>GitHub Pages</li></ul>
           </div>
         </div>
       </div>
@@ -308,19 +327,19 @@
     <!-- Certificates (rendered from the CERTIFICATES array in script.js) -->
     <section class="section" id="certificates">
       <div class="container">
-        <h2>Certificates</h2>
-        <p class="section-intro">I love learning, and these are some of the courses and trainings I have completed.</p>
+        <h2>Certifikáty</h2>
+        <p class="section-intro">Ráda se učím a tohle jsou některé z kurzů a školení, které mám za sebou.</p>
         <div class="cards certificates" id="certificates-list"></div>
-        <noscript><p>Turn on JavaScript to see the list of certificates.</p></noscript>
+        <noscript><p>Pro zobrazení certifikátů zapněte JavaScript.</p></noscript>
 
-        <dialog class="lightbox" id="lightbox" aria-label="Certificate">
-          <button class="lightbox-btn lightbox-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
-          <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous certificate"><svg class="icon"><use href="#i-prev"/></svg></button>
+        <dialog class="lightbox" id="lightbox" aria-label="Certifikát">
+          <button class="lightbox-btn lightbox-close" type="button" aria-label="Zavřít"><svg class="icon"><use href="#i-close"/></svg></button>
+          <button class="lightbox-btn lightbox-prev" type="button" aria-label="Předchozí certifikát"><svg class="icon"><use href="#i-prev"/></svg></button>
           <figure>
             <img class="lightbox-img" src="" alt="">
             <figcaption class="lightbox-caption"></figcaption>
           </figure>
-          <button class="lightbox-btn lightbox-next" type="button" aria-label="Next certificate"><svg class="icon"><use href="#i-next"/></svg></button>
+          <button class="lightbox-btn lightbox-next" type="button" aria-label="Další certifikát"><svg class="icon"><use href="#i-next"/></svg></button>
         </dialog>
       </div>
     </section>
@@ -328,9 +347,9 @@
     <!-- Community -->
     <section class="section section-alt" id="community">
       <div class="container narrow">
-        <h2>Community</h2>
-        <p>I've been part of <a href="https://www.czechitas.cz/" target="_blank" rel="noopener">Czechitas</a> since 2015. I started as a student, later coached HTML &amp; CSS courses and graduated from the UX course.</p>
-        <p>When I'm not working on websites, I travel solo through the mountains and write about it on my <a href="https://tikdobezikolem.cz/" target="_blank" rel="noopener">blog</a>.</p>
+        <h2>Komunita</h2>
+        <p>Od roku 2015 jsem součástí komunity <a href="https://www.czechitas.cz/" target="_blank" rel="noopener">Czechitas</a>. Začínala jsem jako studentka, později jsem koučovala kurzy HTML a CSS a absolvovala UX kurz.</p>
+        <p>Když zrovna nepracuju na webech, cestuju sama po horách a píšu o tom na svém <a href="https://tikdobezikolem.cz/" target="_blank" rel="noopener">blogu</a>.</p>
       </div>
     </section>
 
@@ -338,8 +357,8 @@
     <section class="section" id="contact">
       <div class="container contact-inner">
         <div class="contact-info">
-          <h2>Contact</h2>
-          <p>Have a project, a question or just want to say hi? Write me a message.</p>
+          <h2>Kontakt</h2>
+          <p>Máte projekt, otázku, nebo mě chcete jen pozdravit? Napište mi.</p>
           <ul class="contact-links">
             <li><a href="mailto:vendula.bezakova@gmail.com"><svg class="icon"><use href="#i-mail"/></svg> vendula.bezakova@gmail.com</a></li>
             <li><a href="https://www.linkedin.com/in/vendula-bezakova/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
@@ -350,24 +369,24 @@
         <!-- Messages are sent via Web3Forms (web3forms.com) to vendula.bezakova@gmail.com; the access key is public by design -->
         <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post" data-endpoint="https://api.web3forms.com/submit">
           <input type="hidden" name="access_key" value="6b9fdf33-0884-419b-bf13-23b371e6a202">
-          <input type="hidden" name="from_name" value="Vendula Bezáková – website">
+          <input type="hidden" name="from_name" value="Vendula Bezáková – web">
           <!-- Honeypot: bots tick it, people never see it -->
           <input type="checkbox" name="botcheck" hidden style="display:none" tabindex="-1" autocomplete="off">
           <div class="field">
-            <label for="cf-name">Name <span class="required">(required)</span></label>
+            <label for="cf-name">Jméno <span class="required">(povinné)</span></label>
             <input id="cf-name" name="name" type="text" autocomplete="name" required>
           </div>
           <div class="field">
-            <label for="cf-email">E-mail <span class="required">(required)</span></label>
+            <label for="cf-email">E-mail <span class="required">(povinné)</span></label>
             <input id="cf-email" name="email" type="email" autocomplete="email" required>
           </div>
           <div class="field">
-            <label for="cf-message">Message <span class="required">(required)</span></label>
+            <label for="cf-message">Zpráva <span class="required">(povinné)</span></label>
             <textarea id="cf-message" name="message" rows="5" required></textarea>
           </div>
-          <button class="btn btn-primary" type="submit">Send message</button>
+          <button class="btn btn-primary" type="submit">Odeslat zprávu</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="form-disclaimer">By submitting this form, you acknowledge that I will use your name, email address and message only to reply to your inquiry. I will not share your data with third parties or use it for marketing. Your message is stored only in my email inbox and deleted when no longer needed. If you would like me to delete your data sooner, just email me.</p>
+          <p class="form-disclaimer">Odesláním formuláře berete na vědomí, že vaše jméno, e-mailovou adresu a zprávu použiju pouze k odpovědi na váš dotaz. Vaše údaje nepředám třetím stranám ani je nepoužiju k marketingu. Zpráva je uložená jen v mé e-mailové schránce a smažu ji, jakmile ji nebudu potřebovat. Pokud chcete, abych vaše údaje smazala dřív, stačí mi napsat.</p>
         </form>
       </div>
     </section>

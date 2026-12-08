@@ -127,7 +127,9 @@ h3 { font-size: 1.15rem; }
   min-height: var(--header-h);
 }
 
+/* margin-right: auto keeps the logo left and groups the menu with the language switcher on the right */
 .logo {
+  margin-right: auto;
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 1.15rem;
@@ -158,6 +160,61 @@ h3 { font-size: 1.15rem; }
 .site-nav a.nav-cta:hover,
 .site-nav a.nav-cta.active { background: var(--c-text); color: var(--c-surface); }
 
+/* ---------- Language switcher ---------- */
+.lang-switch {
+  position: relative;
+  margin-left: 12px;
+}
+.lang-toggle {
+  display: flex;
+  padding: 4px;
+  border-radius: 50%;
+  cursor: pointer;
+  list-style: none;
+  transition: background 0.2s;
+}
+.lang-toggle::-webkit-details-marker { display: none; }
+.lang-toggle:hover,
+.lang-switch[open] .lang-toggle { background: var(--c-bg-alt); }
+.lang-toggle .flag { width: 28px; height: 28px; }
+
+.flag {
+  display: block;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--c-border);
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  min-width: 112px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.lang-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: var(--c-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.lang-menu a:hover { background: var(--c-bg); }
+.lang-menu a[aria-current] { background: var(--c-bg-alt); color: var(--c-primary); }
+
 /* Hamburger (checkbox hack, works without JS) */
 .nav-toggle {
   position: absolute;
@@ -167,6 +224,10 @@ h3 { font-size: 1.15rem; }
 .nav-toggle-label { display: none; }
 
 @media (max-width: 980px) {
+  /* Mobile header order: logo | language | hamburger */
+  .lang-switch { order: 1; margin-right: 4px; }
+  .nav-toggle-label { order: 2; }
+
   .nav-toggle-label {
     display: flex;
     padding: 8px;
