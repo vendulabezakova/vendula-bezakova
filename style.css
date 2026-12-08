@@ -20,6 +20,7 @@
 
   --header-h: 68px;
   --radius: 14px;
+  --blob-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; /* organic shape: hero photo + service icons */
   --shadow: 0 6px 24px var(--c-shadow);
 }
 
@@ -294,7 +295,7 @@ h3 { font-size: 1.15rem; }
   aspect-ratio: 1;
   object-fit: cover;
   margin-left: auto;
-  border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%;
+  border-radius: var(--blob-radius);
   box-shadow: 18px 18px 0 var(--c-bg-alt);
 }
 
@@ -351,6 +352,63 @@ h3 { font-size: 1.15rem; }
 }
 
 /* ---------- Skills ---------- */
+/* "How I can help" cards above the skills grid: 2×2 on wide screens, stacked on mobile */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.25rem;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.service-card {
+  padding: 24px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+}
+.service-card h3 { margin: 16px 0 6px; }
+.service-card p { margin: 0; color: var(--c-muted); font-size: 0.97rem; }
+/* Icon sits on the same organic blob as the hero photo (--blob-radius).
+   The blob is a ::before layer, so it can rotate per card while the icon stays upright. */
+.service-icon {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  color: var(--c-accent);
+}
+.service-icon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--blob-radius);
+  transform: rotate(var(--blob-rot, 0deg));
+  /* Variant A – soft ochre fill (active) */
+  background: color-mix(in srgb, var(--c-decor) 25%, var(--c-surface));
+  /* Variant B – ochre outline only: comment out the background above and uncomment this line */
+  /* border: 2px solid var(--c-decor); */
+}
+.service-icon svg { width: 24px; height: 24px; }
+
+/* A slightly different turn per card, so the four blobs look hand-placed */
+.service-card:nth-child(4n + 2) { --blob-rot: 40deg; }
+.service-card:nth-child(4n + 3) { --blob-rot: 110deg; }
+.service-card:nth-child(4n + 4) { --blob-rot: 200deg; }
+
+/* Hover: the blob "breathes" – a small extra turn and swell; no motion when reduced motion is preferred */
+@media (prefers-reduced-motion: no-preference) {
+  .service-icon::before { transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .service-card:hover .service-icon::before {
+    transform: rotate(calc(var(--blob-rot, 0deg) + 15deg)) scale(1.15);
+  }
+}
+
+.skills-heading { margin-top: 72px; }
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
