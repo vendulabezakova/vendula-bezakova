@@ -132,6 +132,7 @@ function initLightbox() {
 // Mobile menu: close after clicking a link
 function initNav() {
   const toggle = document.getElementById('nav-toggle');
+  if (!toggle) return;
   document.querySelectorAll('.site-nav a').forEach((link) => {
     link.addEventListener('click', () => { toggle.checked = false; });
   });
@@ -164,7 +165,13 @@ function initLangSwitch() {
 // Highlight the menu item of the section currently in view
 function initActiveNav() {
   const links = [...document.querySelectorAll('.site-nav a')];
-  const sections = links.map((link) => document.querySelector(link.getAttribute('href')));
+  // href can be "#about" or "/#about" (on other pages) – use only the hash part
+  const sections = links.map((link) => {
+    const hash = new URL(link.href, window.location.href).hash;
+    return hash.length > 1 ? document.querySelector(hash) : null;
+  });
+  // No section from the menu on this page (e.g. case study): keep the menu as written in the HTML
+  if (!sections.some(Boolean)) return;
 
   function update() {
     const offset = window.scrollY + window.innerHeight * 0.35;
@@ -235,7 +242,8 @@ function initContactForm() {
   });
 }
 
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 renderCertificates();
 initLightbox();
 initNav();
