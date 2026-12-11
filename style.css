@@ -926,3 +926,18 @@ h3 { font-size: 1.15rem; }
 
 .narrow ul { padding-left: 1.25em; }
 .narrow ul li { margin-bottom: 0.5em; }
+
+/* Graf ze Search Console v případové studii */
+.cs-chart { margin: 8px 0 40px; }
+.cs-chart img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--c-surface);
+}
+.cs-chart figcaption {
+  margin-top: 12px;
+  font-size: 0.93rem;
+  color: var(--c-muted);
+}
