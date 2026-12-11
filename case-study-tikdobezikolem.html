@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Případová studie: obnova blogu Ti, kdo běží kolem – Vendula Bezáková</title>
+  <meta name="description" content="Jak jsem po 5 letech oživila cestovatelský blog: redesign na child theme, nový koncept a 27 článků. Po 3 měsících je web ve vyhledávání o 8 míst výš a prokliky se ztrojnásobily.">
+  <link rel="canonical" href="https://vendulabezakova.cz/case-study-tikdobezikolem/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vendulabezakova.cz/case-study-tikdobezikolem/">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:title" content="Případová studie: obnova blogu Ti, kdo běží kolem">
+  <meta property="og:description" content="Po 3 měsících od obnovy: ve vyhledávání o 8 míst výš, prokliky ×3.">
+  <meta property="og:image" content="https://vendulabezakova.cz/images/projects/tikdobezikolem.jpg">
+  <meta property="og:image:alt" content="Úvodní stránka blogu Ti, kdo běží kolem">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Jak jsem po 5 letech oživila zapomenutý blog",
+      "datePublished": "2026-12-08",
+      "inLanguage": "cs",
+      "image": "https://vendulabezakova.cz/images/projects/tikdobezikolem.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Vendula Bezáková",
+        "url": "https://vendulabezakova.cz/"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat+Alternates:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=10">
+  <script src="/script.js?v=5" defer></script>
+  <script data-goatcounter="https://vendulabezakova.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+  <!-- SVG icon sprite (jen ikony, které tahle stránka používá) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6 M20 4l-9 9 M18 14v6H4V6h6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16 M4 12h16 M4 17h16"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12 M18 6L6 18"/></symbol>
+    <symbol id="i-flag-cz" viewBox="-0.43 0 6 4" preserveAspectRatio="xMidYMid slice"><path fill="#fff" d="M0 0h6v2H0z"/><path fill="#d7141a" d="M0 2h6v2H0z"/><path fill="#11457e" d="M0 0l3 2-3 2z"/></symbol>
+    <clipPath id="flag-gb-clip"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
+    <symbol id="i-flag-gb" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l60 30m0-30L0 30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-gb-clip)" d="M0 0l60 30m0-30L0 30"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#c8102e" stroke-width="6" d="M30 0v30M0 15h60"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">Vendula Bezáková</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Otevřít menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <svg class="icon icon-open"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-close"/></svg>
+      </label>
+
+      <nav class="site-nav" aria-label="Hlavní menu">
+        <ul>
+          <li><a href="/#about">O mně</a></li>
+          <li><a href="/#projects" class="active" aria-current="true">Projekty</a></li>
+          <li><a href="/#experience">Zkušenosti</a></li>
+          <li><a href="/#skills">Dovednosti</a></li>
+          <li><a href="/#certificates">Certifikáty</a></li>
+          <li><a href="/#community">Komunita</a></li>
+          <li><a href="/#contact" class="nav-cta">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <details class="lang-switch">
+        <summary class="lang-toggle" aria-label="Jazyk: čeština. Změnit jazyk">
+          <svg class="flag" aria-hidden="true"><use href="#i-flag-cz"/></svg>
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="/case-study-tikdobezikolem/" hreflang="cs" lang="cs" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#i-flag-cz"/></svg> CS</a></li>
+          <li><a href="/en/" hreflang="en" lang="en"><svg class="flag" aria-hidden="true"><use href="#i-flag-gb"/></svg> EN</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Úvod -->
+    <section class="cs-hero">
+      <div class="container narrow">
+        <a class="cs-back" href="/#projects"><svg class="icon"><use href="#i-prev"/></svg> Zpět na projekty</a>
+        <p class="eyebrow">Případová studie · vlastní projekt</p>
+        <h1>Jak jsem po 5 letech oživila zapomenutý blog</h1>
+        <p class="lead">Ti, kdo běží kolem byl osobní blog, který od roku 2021 stál. V září 2026 jsem ho obnovila jako cestovatelský blog o horách. Po 3 měsících je ve vyhledávání Google o 8 míst výš a lidé na něj klikají třikrát častěji.</p>
+
+        <dl class="cs-facts">
+          <div><dt>Web</dt><dd><a href="https://tikdobezikolem.cz/" target="_blank" rel="noopener">tikdobezikolem.cz <svg class="icon"><use href="#i-external"/></svg></a></dd></div>
+          <div><dt>Obnova</dt><dd>září–prosinec 2026</dd></div>
+          <div><dt>Platforma</dt><dd>WordPress, child theme</dd></div>
+          <div><dt>Moje role</dt><dd>koncept, design, obsah, SEO</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Výsledky v kostce -->
+    <section class="section section-alt" aria-labelledby="vysledky-prehled">
+      <div class="container narrow">
+        <h2 id="vysledky-prehled">Výsledky po 3 měsících</h2>
+        <ul class="cs-stats">
+          <li class="cs-stat">
+            <span class="cs-stat-value">20 → 12</span>
+            <span class="cs-stat-label">průměrná pozice</span>
+            <span class="cs-stat-detail">o 8 míst výš ve vyhledávání</span>
+          </li>
+          <li class="cs-stat">
+            <span class="cs-stat-value">×3</span>
+            <span class="cs-stat-label">prokliky z Googlu</span>
+            <span class="cs-stat-detail">ze 13 na 41</span>
+          </li>
+          <li class="cs-stat">
+            <span class="cs-stat-value">2 % → 4,3 %</span>
+            <span class="cs-stat-label">míra prokliku</span>
+            <span class="cs-stat-detail">víc než dvojnásobek</span>
+          </li>
+        </ul>
+        <p class="cs-note">Srovnávám poslední 3 měsíce se stejným obdobím loni v Google Search Console. Turistika je sezónní, proto meziroční srovnání, aby výsledky nezkresloval podzim.</p>
+      </div>
+    </section>
+
+    <!-- Výchozí stav -->
+    <section class="section" aria-labelledby="vychozi-stav">
+      <div class="container narrow">
+        <h2 id="vychozi-stav">Výchozí stav</h2>
+        <p>Blog vznikl jako osobní deník. Psala jsem o knihách, marketingu, osobním rozvoji i o horách. Rubriky měly hravé názvy jako „Vypadlo mi z knihovny“ nebo „Vysypáno z rukávu“, jenže návštěvník z nich nepoznal, o čem web vlastně je. A Google taky ne.</p>
+        <p>Posledních 15 článků vyšlo mezi lety 2019 a 2021. Pak web 5 let stál na stejné šabloně bez jediné aktualizace. Ve vyhledávání se držel v průměru kolem 20. pozice, tedy na druhé až třetí stránce výsledků.</p>
+      </div>
+    </section>
+
+    <!-- Postup -->
+    <section class="section section-alt" aria-labelledby="postup">
+      <div class="container narrow">
+        <h2 id="postup">Co jsem udělala</h2>
+        <ol class="cs-steps">
+          <li>
+            <h3>Nový koncept: jen hory</h3>
+            <p>Z osobního blogu se stal čistě cestovatelský blog s důrazem na hory na Balkáně a v Alpách. Rubriky jsou teď podle zemí a pohoří, třeba Balkán › Bosna a Hercegovina › Prenj. Je to srozumitelné pro čtenáře i pro vyhledávače.</p>
+          </li>
+          <li>
+            <h3>Redesign na child theme</h3>
+            <p>Nový vzhled jsem postavila na child theme. Všechny pluginy a funkce zůstaly, nic se nemuselo přenastavovat a web je připravený na aktualizace šablony.</p>
+          </li>
+          <li>
+            <h3>Vlastní karty v článcích</h3>
+            <p>Každý článek má přehledné karty se základními informacemi o túře, takže čtenář hned vidí, jestli je trasa pro něj.</p>
+          </li>
+          <li>
+            <h3>27 nových článků za 10 týdnů</h3>
+            <p>Mezi koncem září a začátkem prosince 2026 vyšlo 27 článků: túry, vícedenní přechody i itineráře, například Bosna, Kosovo nebo Arménie na vlastní pěst. Témata a titulky jsem psala podle toho, co lidé skutečně hledají.</p>
+          </li>
+          <li>
+            <h3>První kroky mimo vlastní web</h3>
+            <p>Jeden článek vyšel na portálu treking.cz a zapojila jsem se do diskuzí na cestovatelských blozích, aby se o webu dozvěděli lidé, kteří o horách čtou.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Před a po -->
+    <section class="section" aria-labelledby="pred-a-po">
+      <div class="container">
+        <h2 id="pred-a-po">Před a po</h2>
+        <div class="cs-compare">
+          <figure>
+            <img src="/images/projects/tikdobezikolem-pred.webp" alt="Původní podoba blogu s rubrikami o knihách, marketingu a osobním rozvoji" width="1200" height="900" loading="lazy">
+            <figcaption><strong>Před</strong> Původní podoba, která vydržela beze změny až do obnovy v září 2026. Archivní snímek, obrázky se nedochovaly.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/projects/tikdobezikolem-po.webp" alt="Obnovený blog zaměřený na hory na Balkáně a v Alpách" width="1200" height="900" loading="lazy">
+            <figcaption><strong>Po</strong> Cestovatelský blog o horách.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Výsledky detailně -->
+    <section class="section section-alt" aria-labelledby="vysledky">
+      <div class="container narrow">
+        <h2 id="vysledky">Výsledky v číslech</h2>
+        <div class="cs-table-wrap">
+          <table class="cs-table">
+            <caption>Google Search Console, vyhledávání na webu. Poslední 3 měsíce ve srovnání se stejným obdobím loni.</caption>
+            <thead>
+              <tr><th scope="col">Metrika</th><th scope="col">Loni</th><th scope="col">Letos</th><th scope="col">Změna</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Prokliky</th><td>13</td><td>41</td><td>+215 %</td></tr>
+              <tr><th scope="row">Zobrazení</th><td>645</td><td>947</td><td>+47 %</td></tr>
+              <tr><th scope="row">Míra prokliku</th><td>2 %</td><td>4,3 %</td><td>víc než 2×</td></tr>
+              <tr><th scope="row">Průměrná pozice</th><td>20,4</td><td>12,4</td><td>o 8 míst výš</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Co z toho vyplývá</h3>
+        <p>Prokliky rostou rychleji než zobrazení. Web se tedy neukazuje jen častěji, lidé na něj taky víc klikají. Pomohly lepší pozice a titulky psané podle toho, co lidé hledají.</p>
+        <p>Týdenní zobrazení po obnově pořád stoupají. Většina nových článků je stará jen pár týdnů a Google je teprve začíná řadit, takže tohle jsou první výsledky, ne konečný stav.</p>
+
+        <h3>Co lidé čtou</h3>
+        <p>Google Analytics ukazuje, že nejvíc pozornosti dostávají podrobné itineráře. Průvodce Tenerife bez auta a Bosna na vlastní pěst čtou lidé v průměru 3–4 minuty, Arménie na vlastní pěst přitáhla nejvíc čtenářů ze všech článků. Druhou nejnavštěvovanější stránkou je rubrika Balkán. Nová struktura podle zemí a pohoří tedy lidem pomáhá najít, co hledají.</p>
+        <p>Pro další obsah z toho plyne jasný směr: víc praktických průvodců „na vlastní pěst“.</p>
+      </div>
+    </section>
+
+    <!-- Co dál -->
+    <section class="section" aria-labelledby="co-dal">
+      <div class="container narrow">
+        <h2 id="co-dal">Co dál</h2>
+        <p>Web dál sleduju v Search Console a Google Analytics. Případovou studii aktualizuju na jaře 2027, kdy začne turistická sezóna a nové články budou mít za sebou pár měsíců.</p>
+
+        <aside class="cs-cta" aria-labelledby="cta-nadpis">
+          <h2 id="cta-nadpis">Stojí váš web na místě?</h2>
+          <p>Podívám se, kde vám utíkají návštěvníci a co ho drží dole ve vyhledávání.</p>
+          <a class="btn btn-primary" href="/#contact">Napište mi</a>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Vendula Bezáková</p>
+    </div>
+  </footer>
+
+</body>
+</html>
