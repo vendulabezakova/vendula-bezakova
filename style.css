@@ -893,39 +893,13 @@ h3 { font-size: 1.15rem; }
 .cs-table tbody tr:last-child > * { border-bottom: 0; }
 .cs-table td:last-child { font-weight: 600; color: var(--c-primary); }
 
-/* Výzva na konci */
-.cs-cta {
-  margin-top: 56px;
-  padding: 40px 28px;
-  text-align: center;
-  background: var(--c-bg-alt);
-  border-radius: var(--radius);
-}
-.cs-cta h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); }
-.cs-cta p { color: var(--c-muted); margin: 0 0 20px; }
+/* ---------- Šířky sekcí na case study ---------- */
+/* Všechny sekce jsou v jednom .container (1120 px) jako na homepage,
+   žádné další omezení šířky, takže vše lícuje s logem a nadpisy. */
+.cs-hero .lead { max-width: none; }
 
-.cs-cta-form {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 32px 40px;
-  align-items: start;
-  text-align: left;
-  padding: 40px 36px;
-}
-.cs-cta-form .cs-cta-text p { margin: 0 0 16px; }
-.cs-cta-form .cs-cta-mail { font-size: 0.95rem; }
-.cs-cta-form .cs-cta-mail a { color: var(--c-primary); font-weight: 600; }
-.cs-cta-form .cs-cta-mail a:hover { color: var(--c-text); }
-.cs-cta-form .contact-form { margin: 0; }
-.cs-cta-form .form-status { margin: 12px 0 0; }
-.cs-cta-form .form-disclaimer { margin: 12px 0 0; }
-
-@media (max-width: 900px) {
-  .cs-cta-form { grid-template-columns: 1fr; padding: 28px 20px; }
-}
-
-.narrow ul { padding-left: 1.25em; }
-.narrow ul li { margin-bottom: 0.5em; }
+.cs-main ul:not(.cs-stats):not(.cs-steps) { padding-left: 1.25em; }
+.cs-main ul:not(.cs-stats):not(.cs-steps) li { margin-bottom: 0.5em; }
 
 /* Graf ze Search Console v případové studii */
 .cs-chart { margin: 8px 0 40px; }
